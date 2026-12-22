@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 5 problems · 0 labs · 0 math · 0 intuition
+**6** solved · 6 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-21 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-22 | [solution](problems/0017-k-means-clustering) |
 | [Precision and Recall at Threshold](https://www.deep-ml.com/problems/849) | medium | 2026-12-22 | [solution](problems/0849-precision-and-recall-at-threshold) |
+| [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-12-22 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [Implement Multi-Head Self-Attention](https://www.deep-ml.com/problems/904) | hard | 2026-12-21 | [solution](problems/0904-implement-multi-head-self-attention) |
 
 ---
