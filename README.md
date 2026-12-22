@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 7 problems · 0 labs · 0 math · 0 intuition
+**8** solved · 8 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Implement Precision Metric](https://www.deep-ml.com/problems/46) | easy | 2026-12-22 | [solution](problems/0046-implement-precision-metric) |
 | [BatchNorm1d Supporting 2D and 3D Inputs](https://www.deep-ml.com/problems/1005) | medium | 2026-12-22 | [solution](problems/1005-batchnorm1d-supporting-2d-and-3d-inputs) |
+| [Dot Product of Two Sparse Vectors](https://www.deep-ml.com/problems/1163) | medium | 2026-12-22 | [solution](problems/1163-dot-product-of-two-sparse-vectors) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-21 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-22 | [solution](problems/0017-k-means-clustering) |
 | [Precision and Recall at Threshold](https://www.deep-ml.com/problems/849) | medium | 2026-12-22 | [solution](problems/0849-precision-and-recall-at-threshold) |

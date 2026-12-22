@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:12:35.489Z",
+  "generated_at": "2026-12-22T06:48:07.216Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-12-22T06:12:30.483Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:1163": {
+      "kind": "problem",
+      "id": "1163",
+      "title": "Dot Product of Two Sparse Vectors",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/1163",
+      "path": "problems/1163-dot-product-of-two-sparse-vectors",
+      "first_solved_at": "2026-12-22T06:48:01.722Z",
+      "last_pushed_at": "2026-12-22T06:48:01.722Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
