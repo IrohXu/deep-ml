@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:48:07.216Z",
+  "generated_at": "2026-12-22T18:41:44.085Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -104,6 +104,19 @@
       "last_pushed_at": "2026-12-22T06:48:01.722Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:276": {
+      "kind": "problem",
+      "id": "276",
+      "title": "Implement ROC Curve Calculation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/276",
+      "path": "problems/0276-implement-roc-curve-calculation",
+      "first_solved_at": "2026-12-22T18:41:42.339Z",
+      "last_pushed_at": "2026-12-22T18:41:42.339Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
