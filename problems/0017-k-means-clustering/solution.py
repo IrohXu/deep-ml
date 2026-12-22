@@ -15,8 +15,8 @@ def k_means_clustering(points: list[tuple[float, ...]], k: int, initial_centroid
         for j in range(k):
             new_centroids[j] = np.mean(points[labels == j], axis=0)
         
-        # if new_centroids == centroids:
-        #     break
+        if np.allclose(new_centroids, centroids):
+            break
         
         centroids = new_centroids
     final_centroids = [tuple(i) for i in centroids]
