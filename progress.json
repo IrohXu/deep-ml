@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:54:28.511Z",
+  "generated_at": "2026-12-22T06:12:35.489Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -78,6 +78,19 @@
       "last_pushed_at": "2026-12-22T05:54:23.443Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:1005": {
+      "kind": "problem",
+      "id": "1005",
+      "title": "BatchNorm1d Supporting 2D and 3D Inputs",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1005",
+      "path": "problems/1005-batchnorm1d-supporting-2d-and-3d-inputs",
+      "first_solved_at": "2026-12-22T06:12:30.483Z",
+      "last_pushed_at": "2026-12-22T06:12:30.483Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
